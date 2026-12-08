@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "sap-iflow-conformance-harness"
+authors:
+  - family-names: Varanganti
+    given-names: Rameshkumar
+    orcid: "https://orcid.org/0009-0008-1152-8026"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/rameshvaranganti/sap-iflow-conformance-harness"
+preferred-citation:
+  type: conference-paper
+  authors:
+    - family-names: Varanganti
+      given-names: Rameshkumar
+  title: "A Spec-Conformance Harness for Validating Machine-Generated SAP Cloud Integration Flows"
+  conference:
+    name: "2026 International Conference on Computer and Applications (ICCA)"
+  publisher:
+    name: IEEE
+  year: 2026

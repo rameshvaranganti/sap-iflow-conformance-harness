@@ -1,0 +1,82 @@
+[
+  {
+    "id": "IDOC_TO_SFTP",
+    "ingress": "IDOC",
+    "target": "SFTP"
+  },
+  {
+    "id": "IDOC_TO_HTTP",
+    "ingress": "IDOC",
+    "target": "HTTP"
+  },
+  {
+    "id": "IDOC_TO_FILE",
+    "ingress": "IDOC",
+    "target": "FILE"
+  },
+  {
+    "id": "IDOC_TO_PROCESSDIRECT",
+    "ingress": "IDOC",
+    "target": "PROCESSDIRECT"
+  },
+  {
+    "id": "HTTPS_TO_SFTP",
+    "ingress": "HTTPS",
+    "target": "SFTP"
+  },
+  {
+    "id": "HTTPS_TO_HTTP",
+    "ingress": "HTTPS",
+    "target": "HTTP"
+  },
+  {
+    "id": "HTTPS_TO_FILE",
+    "ingress": "HTTPS",
+    "target": "FILE"
+  },
+  {
+    "id": "HTTPS_TO_PROCESSDIRECT",
+    "ingress": "HTTPS",
+    "target": "PROCESSDIRECT"
+  },
+  {
+    "id": "TIMER_TO_SFTP",
+    "ingress": "TIMER",
+    "target": "SFTP"
+  },
+  {
+    "id": "TIMER_TO_HTTP",
+    "ingress": "TIMER",
+    "target": "HTTP"
+  },
+  {
+    "id": "TIMER_TO_FILE",
+    "ingress": "TIMER",
+    "target": "FILE"
+  },
+  {
+    "id": "TIMER_TO_PROCESSDIRECT",
+    "ingress": "TIMER",
+    "target": "PROCESSDIRECT"
+  },
+  {
+    "id": "DUAL_TO_SFTP",
+    "ingress": "DUAL",
+    "target": "SFTP"
+  },
+  {
+    "id": "DUAL_TO_HTTP",
+    "ingress": "DUAL",
+    "target": "HTTP"
+  },
+  {
+    "id": "DUAL_TO_FILE",
+    "ingress": "DUAL",
+    "target": "FILE"
+  },
+  {
+    "id": "DUAL_TO_PROCESSDIRECT",
+    "ingress": "DUAL",
+    "target": "PROCESSDIRECT"
+  }
+]
