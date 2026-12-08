@@ -1,0 +1,9 @@
+{
+  "tool": "cpi-iflow-agentic-builder / build_cpi_iflow_artifact",
+  "captured_on": "2026-12-07",
+  "packageId": "ICCA_Eval",
+  "iflowId": "ICCA_HTTPS_TO_FILE",
+  "iflowName": "ICCA HTTPS to FILE",
+  "ingressType": "HTTPS",
+  "targetAdapter": "FILE"
+}

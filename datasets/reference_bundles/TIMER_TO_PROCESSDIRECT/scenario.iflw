@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn2:definitions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xmlns:bpmn2="http://www.omg.org/spec/BPMN/20100524/MODEL"
+                   xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI"
+                   xmlns:ifl="http://sap.com/xi/content/iflow"
+                   id="Definitions_REF_TIMER_TO_PROCESSDIRECT" targetNamespace="http://sap.com/xi/content/iflow">
+  <bpmn2:collaboration id="Collaboration_1" name="REF_TIMER_TO_PROCESSDIRECT">
+    <bpmn2:participant id="Participant_1" name="Integration Process 1" ifl:type="IntegrationProcess" processRef="Process_1"/>
+    <bpmn2:participant id="Receiver" name="Receiver" ifl:type="EndpointRecevier"/>
+    <bpmn2:messageFlow id="Channel_Receiver" sourceRef="Process_1_End" targetRef="Receiver">
+      <bpmn2:extensionElements>
+        <ifl:property key="ComponentType" value="ProcessDirect"/>
+        <ifl:property key="address" value="{{RECEIVER_ADDRESS}}"/>
+        <ifl:property key="authenticationMethod" value="Basic"/>
+        <ifl:property key="credentialName" value="{{RECEIVER_CREDENTIAL}}"/>
+      </bpmn2:extensionElements>
+    </bpmn2:messageFlow>
+  </bpmn2:collaboration>
+  <bpmn2:process id="Process_1" name="Integration Process Process_1" isExecutable="true">
+    <bpmn2:startEvent id="Process_1_Start" name="Timer Start">
+      <bpmn2:outgoing>Process_1_F1</bpmn2:outgoing>
+      <bpmn2:timerEventDefinition id="Process_1_TimerDef">
+        <bpmn2:extensionElements>
+          <ifl:property key="scheduleKey" value="{{TIMER_SCHEDULE}}"/>
+        </bpmn2:extensionElements>
+      </bpmn2:timerEventDefinition>
+    </bpmn2:startEvent>
+    <bpmn2:callActivity id="Process_1_Map" name="Map Order">
+      <bpmn2:extensionElements>
+        <ifl:property key="activityType" value="Mapping"/>
+        <ifl:property key="mappinguri" value="Mapping.xsl"/>
+      </bpmn2:extensionElements>
+      <bpmn2:incoming>Process_1_F1</bpmn2:incoming>
+      <bpmn2:outgoing>Process_1_F2</bpmn2:outgoing>
+    </bpmn2:callActivity>
+    <bpmn2:callActivity id="Process_1_Log" name="Log Payload">
+      <bpmn2:extensionElements>
+        <ifl:property key="activityType" value="Script"/>
+        <ifl:property key="script" value="LogPayload.groovy"/>
+      </bpmn2:extensionElements>
+      <bpmn2:incoming>Process_1_F2</bpmn2:incoming>
+      <bpmn2:outgoing>Process_1_F3</bpmn2:outgoing>
+    </bpmn2:callActivity>
+    <bpmn2:endEvent id="Process_1_End" name="Send">
+      <bpmn2:incoming>Process_1_F3</bpmn2:incoming>
+      <bpmn2:messageEventDefinition id="Process_1_EndDef"/>
+    </bpmn2:endEvent>
+    <bpmn2:sequenceFlow id="Process_1_F1" sourceRef="Process_1_Start" targetRef="Process_1_Map"/>
+    <bpmn2:sequenceFlow id="Process_1_F2" sourceRef="Process_1_Map" targetRef="Process_1_Log"/>
+    <bpmn2:sequenceFlow id="Process_1_F3" sourceRef="Process_1_Log" targetRef="Process_1_End"/>
+    <bpmn2:subProcess id="Process_1_Exc" name="Exception Subprocess" triggeredByEvent="true">
+      <bpmn2:startEvent id="Process_1_ExcStart" name="Error Start">
+        <bpmn2:outgoing>Process_1_EF1</bpmn2:outgoing>
+        <bpmn2:errorEventDefinition id="Process_1_ExcDef"/>
+      </bpmn2:startEvent>
+      <bpmn2:callActivity id="Process_1_ExcScript" name="Handle Error">
+        <bpmn2:extensionElements>
+          <ifl:property key="activityType" value="Script"/>
+          <ifl:property key="script" value="ExceptionHandler.groovy"/>
+        </bpmn2:extensionElements>
+        <bpmn2:incoming>Process_1_EF1</bpmn2:incoming>
+        <bpmn2:outgoing>Process_1_EF2</bpmn2:outgoing>
+      </bpmn2:callActivity>
+      <bpmn2:endEvent id="Process_1_ExcEnd" name="Error End">
+        <bpmn2:incoming>Process_1_EF2</bpmn2:incoming>
+      </bpmn2:endEvent>
+      <bpmn2:sequenceFlow id="Process_1_EF1" sourceRef="Process_1_ExcStart" targetRef="Process_1_ExcScript"/>
+      <bpmn2:sequenceFlow id="Process_1_EF2" sourceRef="Process_1_ExcScript" targetRef="Process_1_ExcEnd"/>
+    </bpmn2:subProcess>
+  </bpmn2:process>
+  <bpmndi:BPMNDiagram id="BPMNDiagram_1" name="Default Collaboration Diagram">
+    <bpmndi:BPMNPlane id="BPMNPlane_1" bpmnElement="Collaboration_1"/>
+  </bpmndi:BPMNDiagram>
+</bpmn2:definitions>

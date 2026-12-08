@@ -1,0 +1,9 @@
+{
+  "tool": "cpi-iflow-agentic-builder / build_cpi_iflow_artifact",
+  "captured_on": "2026-12-07",
+  "packageId": "ICCA_Eval",
+  "iflowId": "ICCA_DUAL_TO_FILE",
+  "iflowName": "ICCA DUAL to FILE",
+  "ingressType": "DUAL",
+  "targetAdapter": "FILE"
+}

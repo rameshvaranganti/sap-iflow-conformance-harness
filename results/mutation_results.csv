@@ -1,0 +1,237 @@
+set,operator,name,spec,expected_check,detected,detected_by_expected,only_expected,error_checks
+targeted,M1,dangling processRef,IDOC_TO_SFTP,C2,True,True,True,C2
+targeted,M2,dangling sequence flow,IDOC_TO_SFTP,C2,True,True,True,C2
+targeted,M3,wrong receiver adapter,IDOC_TO_SFTP,C4,True,True,True,C4
+targeted,M4,wrong sender adapter,IDOC_TO_SFTP,C4,True,True,True,C4
+targeted,M6,undeclared parameter,IDOC_TO_SFTP,C5,True,True,True,C5
+targeted,M7,orphan artifact,IDOC_TO_SFTP,C6,True,True,True,C6
+targeted,M8,missing artifact,IDOC_TO_SFTP,C6,True,True,True,C6
+targeted,M9,channel in local process,IDOC_TO_SFTP,C3,True,True,True,C3
+targeted,M10,truncated XML,IDOC_TO_SFTP,C1,True,True,True,C1
+out_of_scope,M11,wrong mapping logic,IDOC_TO_SFTP,,False,False,False,
+out_of_scope,M12,wrong receiver address,IDOC_TO_SFTP,,False,False,False,
+out_of_scope,M13,wrong authentication type,IDOC_TO_SFTP,,False,False,False,
+out_of_scope,M14,wrong routing condition,IDOC_TO_SFTP,,False,False,False,
+out_of_scope,M16,wrong Groovy script logic,IDOC_TO_SFTP,,False,False,False,
+targeted,M1,dangling processRef,IDOC_TO_HTTP,C2,True,True,True,C2
+targeted,M2,dangling sequence flow,IDOC_TO_HTTP,C2,True,True,True,C2
+targeted,M3,wrong receiver adapter,IDOC_TO_HTTP,C4,True,True,True,C4
+targeted,M4,wrong sender adapter,IDOC_TO_HTTP,C4,True,True,True,C4
+targeted,M6,undeclared parameter,IDOC_TO_HTTP,C5,True,True,True,C5
+targeted,M7,orphan artifact,IDOC_TO_HTTP,C6,True,True,True,C6
+targeted,M8,missing artifact,IDOC_TO_HTTP,C6,True,True,True,C6
+targeted,M9,channel in local process,IDOC_TO_HTTP,C3,True,True,True,C3
+targeted,M10,truncated XML,IDOC_TO_HTTP,C1,True,True,True,C1
+out_of_scope,M11,wrong mapping logic,IDOC_TO_HTTP,,False,False,False,
+out_of_scope,M12,wrong receiver address,IDOC_TO_HTTP,,False,False,False,
+out_of_scope,M13,wrong authentication type,IDOC_TO_HTTP,,False,False,False,
+out_of_scope,M14,wrong routing condition,IDOC_TO_HTTP,,False,False,False,
+out_of_scope,M16,wrong Groovy script logic,IDOC_TO_HTTP,,False,False,False,
+targeted,M1,dangling processRef,IDOC_TO_FILE,C2,True,True,True,C2
+targeted,M2,dangling sequence flow,IDOC_TO_FILE,C2,True,True,True,C2
+targeted,M3,wrong receiver adapter,IDOC_TO_FILE,C4,True,True,True,C4
+targeted,M4,wrong sender adapter,IDOC_TO_FILE,C4,True,True,True,C4
+targeted,M6,undeclared parameter,IDOC_TO_FILE,C5,True,True,True,C5
+targeted,M7,orphan artifact,IDOC_TO_FILE,C6,True,True,True,C6
+targeted,M8,missing artifact,IDOC_TO_FILE,C6,True,True,True,C6
+targeted,M9,channel in local process,IDOC_TO_FILE,C3,True,True,True,C3
+targeted,M10,truncated XML,IDOC_TO_FILE,C1,True,True,True,C1
+out_of_scope,M11,wrong mapping logic,IDOC_TO_FILE,,False,False,False,
+out_of_scope,M12,wrong receiver address,IDOC_TO_FILE,,False,False,False,
+out_of_scope,M13,wrong authentication type,IDOC_TO_FILE,,False,False,False,
+out_of_scope,M14,wrong routing condition,IDOC_TO_FILE,,False,False,False,
+out_of_scope,M16,wrong Groovy script logic,IDOC_TO_FILE,,False,False,False,
+targeted,M1,dangling processRef,IDOC_TO_PROCESSDIRECT,C2,True,True,True,C2
+targeted,M2,dangling sequence flow,IDOC_TO_PROCESSDIRECT,C2,True,True,True,C2
+targeted,M3,wrong receiver adapter,IDOC_TO_PROCESSDIRECT,C4,True,True,True,C4
+targeted,M4,wrong sender adapter,IDOC_TO_PROCESSDIRECT,C4,True,True,True,C4
+targeted,M6,undeclared parameter,IDOC_TO_PROCESSDIRECT,C5,True,True,True,C5
+targeted,M7,orphan artifact,IDOC_TO_PROCESSDIRECT,C6,True,True,True,C6
+targeted,M8,missing artifact,IDOC_TO_PROCESSDIRECT,C6,True,True,True,C6
+targeted,M9,channel in local process,IDOC_TO_PROCESSDIRECT,C3,True,True,True,C3
+targeted,M10,truncated XML,IDOC_TO_PROCESSDIRECT,C1,True,True,True,C1
+out_of_scope,M11,wrong mapping logic,IDOC_TO_PROCESSDIRECT,,False,False,False,
+out_of_scope,M12,wrong receiver address,IDOC_TO_PROCESSDIRECT,,False,False,False,
+out_of_scope,M13,wrong authentication type,IDOC_TO_PROCESSDIRECT,,False,False,False,
+out_of_scope,M14,wrong routing condition,IDOC_TO_PROCESSDIRECT,,False,False,False,
+out_of_scope,M16,wrong Groovy script logic,IDOC_TO_PROCESSDIRECT,,False,False,False,
+targeted,M1,dangling processRef,HTTPS_TO_SFTP,C2,True,True,True,C2
+targeted,M2,dangling sequence flow,HTTPS_TO_SFTP,C2,True,True,True,C2
+targeted,M3,wrong receiver adapter,HTTPS_TO_SFTP,C4,True,True,True,C4
+targeted,M4,wrong sender adapter,HTTPS_TO_SFTP,C4,True,True,True,C4
+targeted,M6,undeclared parameter,HTTPS_TO_SFTP,C5,True,True,True,C5
+targeted,M7,orphan artifact,HTTPS_TO_SFTP,C6,True,True,True,C6
+targeted,M8,missing artifact,HTTPS_TO_SFTP,C6,True,True,True,C6
+targeted,M9,channel in local process,HTTPS_TO_SFTP,C3,True,True,True,C3
+targeted,M10,truncated XML,HTTPS_TO_SFTP,C1,True,True,True,C1
+out_of_scope,M11,wrong mapping logic,HTTPS_TO_SFTP,,False,False,False,
+out_of_scope,M12,wrong receiver address,HTTPS_TO_SFTP,,False,False,False,
+out_of_scope,M13,wrong authentication type,HTTPS_TO_SFTP,,False,False,False,
+out_of_scope,M14,wrong routing condition,HTTPS_TO_SFTP,,False,False,False,
+out_of_scope,M16,wrong Groovy script logic,HTTPS_TO_SFTP,,False,False,False,
+targeted,M1,dangling processRef,HTTPS_TO_HTTP,C2,True,True,True,C2
+targeted,M2,dangling sequence flow,HTTPS_TO_HTTP,C2,True,True,True,C2
+targeted,M3,wrong receiver adapter,HTTPS_TO_HTTP,C4,True,True,True,C4
+targeted,M4,wrong sender adapter,HTTPS_TO_HTTP,C4,True,True,True,C4
+targeted,M6,undeclared parameter,HTTPS_TO_HTTP,C5,True,True,True,C5
+targeted,M7,orphan artifact,HTTPS_TO_HTTP,C6,True,True,True,C6
+targeted,M8,missing artifact,HTTPS_TO_HTTP,C6,True,True,True,C6
+targeted,M9,channel in local process,HTTPS_TO_HTTP,C3,True,True,True,C3
+targeted,M10,truncated XML,HTTPS_TO_HTTP,C1,True,True,True,C1
+out_of_scope,M11,wrong mapping logic,HTTPS_TO_HTTP,,False,False,False,
+out_of_scope,M12,wrong receiver address,HTTPS_TO_HTTP,,False,False,False,
+out_of_scope,M13,wrong authentication type,HTTPS_TO_HTTP,,False,False,False,
+out_of_scope,M14,wrong routing condition,HTTPS_TO_HTTP,,False,False,False,
+out_of_scope,M16,wrong Groovy script logic,HTTPS_TO_HTTP,,False,False,False,
+targeted,M1,dangling processRef,HTTPS_TO_FILE,C2,True,True,True,C2
+targeted,M2,dangling sequence flow,HTTPS_TO_FILE,C2,True,True,True,C2
+targeted,M3,wrong receiver adapter,HTTPS_TO_FILE,C4,True,True,True,C4
+targeted,M4,wrong sender adapter,HTTPS_TO_FILE,C4,True,True,True,C4
+targeted,M6,undeclared parameter,HTTPS_TO_FILE,C5,True,True,True,C5
+targeted,M7,orphan artifact,HTTPS_TO_FILE,C6,True,True,True,C6
+targeted,M8,missing artifact,HTTPS_TO_FILE,C6,True,True,True,C6
+targeted,M9,channel in local process,HTTPS_TO_FILE,C3,True,True,True,C3
+targeted,M10,truncated XML,HTTPS_TO_FILE,C1,True,True,True,C1
+out_of_scope,M11,wrong mapping logic,HTTPS_TO_FILE,,False,False,False,
+out_of_scope,M12,wrong receiver address,HTTPS_TO_FILE,,False,False,False,
+out_of_scope,M13,wrong authentication type,HTTPS_TO_FILE,,False,False,False,
+out_of_scope,M14,wrong routing condition,HTTPS_TO_FILE,,False,False,False,
+out_of_scope,M16,wrong Groovy script logic,HTTPS_TO_FILE,,False,False,False,
+targeted,M1,dangling processRef,HTTPS_TO_PROCESSDIRECT,C2,True,True,True,C2
+targeted,M2,dangling sequence flow,HTTPS_TO_PROCESSDIRECT,C2,True,True,True,C2
+targeted,M3,wrong receiver adapter,HTTPS_TO_PROCESSDIRECT,C4,True,True,True,C4
+targeted,M4,wrong sender adapter,HTTPS_TO_PROCESSDIRECT,C4,True,True,True,C4
+targeted,M6,undeclared parameter,HTTPS_TO_PROCESSDIRECT,C5,True,True,True,C5
+targeted,M7,orphan artifact,HTTPS_TO_PROCESSDIRECT,C6,True,True,True,C6
+targeted,M8,missing artifact,HTTPS_TO_PROCESSDIRECT,C6,True,True,True,C6
+targeted,M9,channel in local process,HTTPS_TO_PROCESSDIRECT,C3,True,True,True,C3
+targeted,M10,truncated XML,HTTPS_TO_PROCESSDIRECT,C1,True,True,True,C1
+out_of_scope,M11,wrong mapping logic,HTTPS_TO_PROCESSDIRECT,,False,False,False,
+out_of_scope,M12,wrong receiver address,HTTPS_TO_PROCESSDIRECT,,False,False,False,
+out_of_scope,M13,wrong authentication type,HTTPS_TO_PROCESSDIRECT,,False,False,False,
+out_of_scope,M14,wrong routing condition,HTTPS_TO_PROCESSDIRECT,,False,False,False,
+out_of_scope,M16,wrong Groovy script logic,HTTPS_TO_PROCESSDIRECT,,False,False,False,
+targeted,M1,dangling processRef,TIMER_TO_SFTP,C2,True,True,True,C2
+targeted,M2,dangling sequence flow,TIMER_TO_SFTP,C2,True,True,True,C2
+targeted,M3,wrong receiver adapter,TIMER_TO_SFTP,C4,True,True,True,C4
+targeted,M5,timer start removed,TIMER_TO_SFTP,C4,True,True,True,C4
+targeted,M6,undeclared parameter,TIMER_TO_SFTP,C5,True,True,True,C5
+targeted,M7,orphan artifact,TIMER_TO_SFTP,C6,True,True,True,C6
+targeted,M8,missing artifact,TIMER_TO_SFTP,C6,True,True,True,C6
+targeted,M9,channel in local process,TIMER_TO_SFTP,C3,True,True,True,C3
+targeted,M10,truncated XML,TIMER_TO_SFTP,C1,True,True,True,C1
+out_of_scope,M11,wrong mapping logic,TIMER_TO_SFTP,,False,False,False,
+out_of_scope,M12,wrong receiver address,TIMER_TO_SFTP,,False,False,False,
+out_of_scope,M13,wrong authentication type,TIMER_TO_SFTP,,False,False,False,
+out_of_scope,M14,wrong routing condition,TIMER_TO_SFTP,,False,False,False,
+out_of_scope,M15,wrong timer schedule,TIMER_TO_SFTP,,False,False,False,
+out_of_scope,M16,wrong Groovy script logic,TIMER_TO_SFTP,,False,False,False,
+targeted,M1,dangling processRef,TIMER_TO_HTTP,C2,True,True,True,C2
+targeted,M2,dangling sequence flow,TIMER_TO_HTTP,C2,True,True,True,C2
+targeted,M3,wrong receiver adapter,TIMER_TO_HTTP,C4,True,True,True,C4
+targeted,M5,timer start removed,TIMER_TO_HTTP,C4,True,True,True,C4
+targeted,M6,undeclared parameter,TIMER_TO_HTTP,C5,True,True,True,C5
+targeted,M7,orphan artifact,TIMER_TO_HTTP,C6,True,True,True,C6
+targeted,M8,missing artifact,TIMER_TO_HTTP,C6,True,True,True,C6
+targeted,M9,channel in local process,TIMER_TO_HTTP,C3,True,True,True,C3
+targeted,M10,truncated XML,TIMER_TO_HTTP,C1,True,True,True,C1
+out_of_scope,M11,wrong mapping logic,TIMER_TO_HTTP,,False,False,False,
+out_of_scope,M12,wrong receiver address,TIMER_TO_HTTP,,False,False,False,
+out_of_scope,M13,wrong authentication type,TIMER_TO_HTTP,,False,False,False,
+out_of_scope,M14,wrong routing condition,TIMER_TO_HTTP,,False,False,False,
+out_of_scope,M15,wrong timer schedule,TIMER_TO_HTTP,,False,False,False,
+out_of_scope,M16,wrong Groovy script logic,TIMER_TO_HTTP,,False,False,False,
+targeted,M1,dangling processRef,TIMER_TO_FILE,C2,True,True,True,C2
+targeted,M2,dangling sequence flow,TIMER_TO_FILE,C2,True,True,True,C2
+targeted,M3,wrong receiver adapter,TIMER_TO_FILE,C4,True,True,True,C4
+targeted,M5,timer start removed,TIMER_TO_FILE,C4,True,True,True,C4
+targeted,M6,undeclared parameter,TIMER_TO_FILE,C5,True,True,True,C5
+targeted,M7,orphan artifact,TIMER_TO_FILE,C6,True,True,True,C6
+targeted,M8,missing artifact,TIMER_TO_FILE,C6,True,True,True,C6
+targeted,M9,channel in local process,TIMER_TO_FILE,C3,True,True,True,C3
+targeted,M10,truncated XML,TIMER_TO_FILE,C1,True,True,True,C1
+out_of_scope,M11,wrong mapping logic,TIMER_TO_FILE,,False,False,False,
+out_of_scope,M12,wrong receiver address,TIMER_TO_FILE,,False,False,False,
+out_of_scope,M13,wrong authentication type,TIMER_TO_FILE,,False,False,False,
+out_of_scope,M14,wrong routing condition,TIMER_TO_FILE,,False,False,False,
+out_of_scope,M15,wrong timer schedule,TIMER_TO_FILE,,False,False,False,
+out_of_scope,M16,wrong Groovy script logic,TIMER_TO_FILE,,False,False,False,
+targeted,M1,dangling processRef,TIMER_TO_PROCESSDIRECT,C2,True,True,True,C2
+targeted,M2,dangling sequence flow,TIMER_TO_PROCESSDIRECT,C2,True,True,True,C2
+targeted,M3,wrong receiver adapter,TIMER_TO_PROCESSDIRECT,C4,True,True,True,C4
+targeted,M5,timer start removed,TIMER_TO_PROCESSDIRECT,C4,True,True,True,C4
+targeted,M6,undeclared parameter,TIMER_TO_PROCESSDIRECT,C5,True,True,True,C5
+targeted,M7,orphan artifact,TIMER_TO_PROCESSDIRECT,C6,True,True,True,C6
+targeted,M8,missing artifact,TIMER_TO_PROCESSDIRECT,C6,True,True,True,C6
+targeted,M9,channel in local process,TIMER_TO_PROCESSDIRECT,C3,True,True,True,C3
+targeted,M10,truncated XML,TIMER_TO_PROCESSDIRECT,C1,True,True,True,C1
+out_of_scope,M11,wrong mapping logic,TIMER_TO_PROCESSDIRECT,,False,False,False,
+out_of_scope,M12,wrong receiver address,TIMER_TO_PROCESSDIRECT,,False,False,False,
+out_of_scope,M13,wrong authentication type,TIMER_TO_PROCESSDIRECT,,False,False,False,
+out_of_scope,M14,wrong routing condition,TIMER_TO_PROCESSDIRECT,,False,False,False,
+out_of_scope,M15,wrong timer schedule,TIMER_TO_PROCESSDIRECT,,False,False,False,
+out_of_scope,M16,wrong Groovy script logic,TIMER_TO_PROCESSDIRECT,,False,False,False,
+targeted,M1,dangling processRef,DUAL_TO_SFTP,C2,True,True,True,C2
+targeted,M2,dangling sequence flow,DUAL_TO_SFTP,C2,True,True,True,C2
+targeted,M3,wrong receiver adapter,DUAL_TO_SFTP,C4,True,True,True,C4
+targeted,M4,wrong sender adapter,DUAL_TO_SFTP,C4,False,False,False,
+targeted,M5,timer start removed,DUAL_TO_SFTP,C4,True,True,True,C4
+targeted,M6,undeclared parameter,DUAL_TO_SFTP,C5,True,True,True,C5
+targeted,M7,orphan artifact,DUAL_TO_SFTP,C6,True,True,True,C6
+targeted,M8,missing artifact,DUAL_TO_SFTP,C6,True,True,True,C6
+targeted,M9,channel in local process,DUAL_TO_SFTP,C3,True,True,True,C3
+targeted,M10,truncated XML,DUAL_TO_SFTP,C1,True,True,True,C1
+out_of_scope,M11,wrong mapping logic,DUAL_TO_SFTP,,False,False,False,
+out_of_scope,M12,wrong receiver address,DUAL_TO_SFTP,,False,False,False,
+out_of_scope,M13,wrong authentication type,DUAL_TO_SFTP,,False,False,False,
+out_of_scope,M14,wrong routing condition,DUAL_TO_SFTP,,False,False,False,
+out_of_scope,M15,wrong timer schedule,DUAL_TO_SFTP,,False,False,False,
+out_of_scope,M16,wrong Groovy script logic,DUAL_TO_SFTP,,False,False,False,
+targeted,M1,dangling processRef,DUAL_TO_HTTP,C2,True,True,True,C2
+targeted,M2,dangling sequence flow,DUAL_TO_HTTP,C2,True,True,True,C2
+targeted,M3,wrong receiver adapter,DUAL_TO_HTTP,C4,True,True,True,C4
+targeted,M4,wrong sender adapter,DUAL_TO_HTTP,C4,False,False,False,
+targeted,M5,timer start removed,DUAL_TO_HTTP,C4,True,True,True,C4
+targeted,M6,undeclared parameter,DUAL_TO_HTTP,C5,True,True,True,C5
+targeted,M7,orphan artifact,DUAL_TO_HTTP,C6,True,True,True,C6
+targeted,M8,missing artifact,DUAL_TO_HTTP,C6,True,True,True,C6
+targeted,M9,channel in local process,DUAL_TO_HTTP,C3,True,True,True,C3
+targeted,M10,truncated XML,DUAL_TO_HTTP,C1,True,True,True,C1
+out_of_scope,M11,wrong mapping logic,DUAL_TO_HTTP,,False,False,False,
+out_of_scope,M12,wrong receiver address,DUAL_TO_HTTP,,False,False,False,
+out_of_scope,M13,wrong authentication type,DUAL_TO_HTTP,,False,False,False,
+out_of_scope,M14,wrong routing condition,DUAL_TO_HTTP,,False,False,False,
+out_of_scope,M15,wrong timer schedule,DUAL_TO_HTTP,,False,False,False,
+out_of_scope,M16,wrong Groovy script logic,DUAL_TO_HTTP,,False,False,False,
+targeted,M1,dangling processRef,DUAL_TO_FILE,C2,True,True,True,C2
+targeted,M2,dangling sequence flow,DUAL_TO_FILE,C2,True,True,True,C2
+targeted,M3,wrong receiver adapter,DUAL_TO_FILE,C4,True,True,True,C4
+targeted,M4,wrong sender adapter,DUAL_TO_FILE,C4,False,False,False,
+targeted,M5,timer start removed,DUAL_TO_FILE,C4,True,True,True,C4
+targeted,M6,undeclared parameter,DUAL_TO_FILE,C5,True,True,True,C5
+targeted,M7,orphan artifact,DUAL_TO_FILE,C6,True,True,True,C6
+targeted,M8,missing artifact,DUAL_TO_FILE,C6,True,True,True,C6
+targeted,M9,channel in local process,DUAL_TO_FILE,C3,True,True,True,C3
+targeted,M10,truncated XML,DUAL_TO_FILE,C1,True,True,True,C1
+out_of_scope,M11,wrong mapping logic,DUAL_TO_FILE,,False,False,False,
+out_of_scope,M12,wrong receiver address,DUAL_TO_FILE,,False,False,False,
+out_of_scope,M13,wrong authentication type,DUAL_TO_FILE,,False,False,False,
+out_of_scope,M14,wrong routing condition,DUAL_TO_FILE,,False,False,False,
+out_of_scope,M15,wrong timer schedule,DUAL_TO_FILE,,False,False,False,
+out_of_scope,M16,wrong Groovy script logic,DUAL_TO_FILE,,False,False,False,
+targeted,M1,dangling processRef,DUAL_TO_PROCESSDIRECT,C2,True,True,True,C2
+targeted,M2,dangling sequence flow,DUAL_TO_PROCESSDIRECT,C2,True,True,True,C2
+targeted,M3,wrong receiver adapter,DUAL_TO_PROCESSDIRECT,C4,True,True,True,C4
+targeted,M4,wrong sender adapter,DUAL_TO_PROCESSDIRECT,C4,False,False,False,
+targeted,M5,timer start removed,DUAL_TO_PROCESSDIRECT,C4,True,True,True,C4
+targeted,M6,undeclared parameter,DUAL_TO_PROCESSDIRECT,C5,True,True,True,C5
+targeted,M7,orphan artifact,DUAL_TO_PROCESSDIRECT,C6,True,True,True,C6
+targeted,M8,missing artifact,DUAL_TO_PROCESSDIRECT,C6,True,True,True,C6
+targeted,M9,channel in local process,DUAL_TO_PROCESSDIRECT,C3,True,True,True,C3
+targeted,M10,truncated XML,DUAL_TO_PROCESSDIRECT,C1,True,True,True,C1
+out_of_scope,M11,wrong mapping logic,DUAL_TO_PROCESSDIRECT,,False,False,False,
+out_of_scope,M12,wrong receiver address,DUAL_TO_PROCESSDIRECT,,False,False,False,
+out_of_scope,M13,wrong authentication type,DUAL_TO_PROCESSDIRECT,,False,False,False,
+out_of_scope,M14,wrong routing condition,DUAL_TO_PROCESSDIRECT,,False,False,False,
+out_of_scope,M15,wrong timer schedule,DUAL_TO_PROCESSDIRECT,,False,False,False,
+out_of_scope,M16,wrong Groovy script logic,DUAL_TO_PROCESSDIRECT,,False,False,False,

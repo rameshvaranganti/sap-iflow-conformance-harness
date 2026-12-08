@@ -1,0 +1,9 @@
+{
+  "tool": "cpi-iflow-agentic-builder / build_cpi_iflow_artifact",
+  "captured_on": "2026-12-07",
+  "packageId": "ICCA_Eval",
+  "iflowId": "ICCA_IDOC_TO_HTTP",
+  "iflowName": "ICCA IDOC to HTTP",
+  "ingressType": "IDOC",
+  "targetAdapter": "HTTP"
+}

@@ -25,28 +25,49 @@ so that *n* specifications producing fewer than *n* distinct hashes reveals sile
 
 Python 3.10+ (standard library only). No SAP tenant, credentials or network access needed.
 
+## Quick start
+
+```
+python src/conformance_harness.py datasets/generated_bundles/template_builder/HTTPS_TO_HTTP --ingress HTTPS --target HTTP
+python src/conformance_harness.py datasets/reference_bundles/HTTPS_TO_HTTP --ingress HTTPS --target HTTP
+```
+
 ## Repository layout
 
 | Path | Contents |
 |------|----------|
-| `src/` | harness, reference generator, mutation operators (M1-M16), output-diversity hashing |
-| `experiments/` | one script per experiment (E1-E4) and table/figure generation |
+| `src/conformance_harness.py` | checks C1-C7, output-diversity hashing, CLI |
+| `src/reference_generator.py` | correct reference bundle for each specification (optionally with a router step) |
+| `src/mutations.py` | targeted operators M1-M10 and out-of-scope operators M11-M16 |
+| `experiments/` | one script per experiment and table/figure generation |
 | `datasets/specifications/` | the 16 ingress x target specifications |
-| `datasets/reference_bundles/` | author-written correct bundles (RQ2) |
-| `datasets/generated_bundles/` | template-builder and LLM outputs (RQ1) |
+| `datasets/reference_bundles/` | output of `reference_generator.py` (RQ2) |
+| `datasets/generated_bundles/template_builder/` | 16 bundles returned by `cpi-iflow-agentic-builder` on 2026-12-07 (RQ1) |
+| `datasets/generated_bundles/llm/` | LLM outputs for E1 (added when the experiment is run) |
 | `datasets/independent_bundles/` | `sources.csv` listing independent SAP flows (not redistributed) |
-| `results/` | CSV outputs used in the paper |
+| `results/` | CSV outputs, `tables.md` and `fig1_heatmap.svg` |
+| `tests/` | regression tests pinning the reported numbers |
 
 ## Reproducing the paper
 
 ```
-python experiments/evaluate_mcp_builder.py        # Table II, Fig. 1
-python experiments/evaluate_llm_generator.py      # Table III (E1)
-python experiments/evaluate_independent_iflows.py # RQ2 independent flows (E2)
-python experiments/evaluate_mutations.py          # Tables IV and V (E3)
-python experiments/benchmark_performance.py       # Section V-D (E4)
-python experiments/make_tables_figures.py
+python experiments/evaluate_mcp_builder.py          # RQ1 template builder: Table II, Fig. 1
+python experiments/evaluate_mutations.py            # RQ3: targeted and out-of-scope mutants
+python experiments/make_tables_figures.py           # results/tables.md, results/fig1_heatmap.svg
+python experiments/benchmark_performance.py         # E4 timing on this machine
+python experiments/evaluate_llm_generator.py        # E1, after adding LLM outputs
+python experiments/evaluate_independent_iflows.py   # E2, after downloading listed flows
+python -m unittest discover -s tests -v
 ```
+
+## Results reproduced by this repository
+
+| Experiment | Result |
+|------------|--------|
+| RQ1 template builder | 16/16 bundles fail; 108 errors (5-8 per bundle, mean 6.75); 1 distinct normalized flow |
+| RQ2 reference bundles | 16/16 pass with no errors or warnings (also the 16 router variants) |
+| RQ3 targeted mutants | 144 of 148 detected, each only by its targeted check; 4 misses are DUAL M4 equivalent mutants |
+| RQ3 out-of-scope mutants | 0 of 88 detected (M11-M16) |
 
 ## Data notes
 

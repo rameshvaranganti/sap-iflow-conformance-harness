@@ -1,5 +1,12 @@
-"""E4: time the harness over all bundles, 1,000 repetitions each after a warm-up."""
+"""E4: time the harness, all seven checks per call, 1,000 repetitions per bundle after a warm-up.
+
+    python experiments/benchmark_performance.py            # reference bundles (default)
+    python experiments/benchmark_performance.py generated  # template-builder bundles
+
+Writes results/performance_results.csv (appends one row per run).
+"""
 import csv
+import json
 import pathlib
 import platform
 import statistics
@@ -8,34 +15,36 @@ import time
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
+from conformance_harness import Spec, check_bundle, load_bundle  # noqa: E402
 
-# ADJUST: import the functions your harness actually exposes.
-from conformance_harness import check_bundle, load_bundle  # noqa: E402
-
-BUNDLE_DIR = ROOT / "datasets" / "reference_bundles"  # or generated_bundles; state which in the paper
+SETS = {
+    "reference": ROOT / "datasets" / "reference_bundles",
+    "generated": ROOT / "datasets" / "generated_bundles" / "template_builder",
+}
 REPS = 1000
 WARMUP = 50
 
 
-def main() -> None:
-    bundles = [load_bundle(p) for p in sorted(BUNDLE_DIR.iterdir()) if p.is_dir()]  # ADJUST
-    if not bundles:
-        sys.exit(f"No bundles found in {BUNDLE_DIR}")
+def main():
+    which = sys.argv[1] if len(sys.argv) > 1 else "reference"
+    specs = json.loads((ROOT / "datasets" / "specifications" / "specs.json").read_text())
+    work = [(load_bundle(SETS[which] / s["id"]), Spec(s["ingress"], s["target"])) for s in specs]
+    sizes = [len(b.iflw.encode("utf-8")) for b, _ in work]
 
     for _ in range(WARMUP):
-        for b in bundles:
-            check_bundle(b)  # ADJUST: pass the specification if your function needs it
-
+        for b, sp in work:
+            check_bundle(b, sp)
     times = []
     for _ in range(REPS):
-        for b in bundles:
+        for b, sp in work:
             t0 = time.perf_counter()
-            check_bundle(b)  # ADJUST
+            check_bundle(b, sp)
             times.append((time.perf_counter() - t0) * 1000.0)
 
     times.sort()
     row = {
-        "bundles": len(bundles),
+        "bundle_set": which,
+        "bundles": len(work),
         "calls": len(times),
         "mean_ms": round(statistics.mean(times), 4),
         "median_ms": round(statistics.median(times), 4),
@@ -43,15 +52,18 @@ def main() -> None:
         "min_ms": round(times[0], 4),
         "max_ms": round(times[-1], 4),
         "sd_ms": round(statistics.stdev(times), 4),
+        "mean_iflw_kb": round(statistics.mean(sizes) / 1024, 2),
         "python": platform.python_version(),
         "os": platform.platform(),
-        "cpu": platform.processor(),
+        "cpu": platform.processor() or platform.machine(),
     }
     out = ROOT / "results" / "performance_results.csv"
-    with out.open("w", newline="") as f:
-        writer = csv.DictWriter(f, fieldnames=row.keys())
-        writer.writeheader()
-        writer.writerow(row)
+    new = not out.exists()
+    with out.open("a", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=row.keys())
+        if new:
+            w.writeheader()
+        w.writerow(row)
     print(row)
 
 

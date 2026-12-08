@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<parameters>
+  <param><name>IDOC_SENDER_ADDRESS</name><type>xsd:string</type><value>/idoc/ORDERS05</value><category>Adapter</category></param>
+  <param><name>SFTP_HOST</name><type>xsd:string</type><value>sftp.enterprise.domain.com</value><category>Adapter</category></param>
+  <param><name>SFTP_PORT</name><type>xsd:string</type><value>22</value><category>Adapter</category></param>
+  <param><name>SFTP_CREDENTIAL_ALIAS</name><type>xsd:string</type><value>SFTP_CREDENTIALS</value><category>Adapter</category></param>
+  <param><name>SFTP_TARGET_DIRECTORY</name><type>xsd:string</type><value>/outbound/orders</value><category>Adapter</category></param>
+  <param><name>TARGET_FILE_NAME_PATTERN</name><type>xsd:string</type><value>ORDERS_${date:now:yyyyMMddHHmmss}.csv</value><category>Adapter</category></param>
+</parameters>

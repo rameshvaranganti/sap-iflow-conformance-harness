@@ -1,0 +1,157 @@
+spec,check,severity,message
+IDOC_TO_SFTP,C2,ERROR,participant Participant_Sender references undefined process Process_Sender
+IDOC_TO_SFTP,C2,ERROR,participant Participant_Receiver references undefined process Process_Receiver
+IDOC_TO_SFTP,C3,ERROR,channel MsgFlow_Outbound attaches to EndEvent_Outbound inside non-integration process Sub_Process_Core
+IDOC_TO_SFTP,C5,WARN,parameter SFTP_CREDENTIAL_ALIAS is declared but never used
+IDOC_TO_SFTP,C5,WARN,parameter SFTP_PORT is declared but never used
+IDOC_TO_SFTP,C6,ERROR,shipped artifact ExceptionHandler.groovy is never referenced
+IDOC_TO_SFTP,C6,ERROR,shipped artifact ORDERS05_To_CSV.xsl is never referenced
+IDOC_TO_SFTP,C7,WARN,no BPMN diagram-interchange section
+IDOC_TO_HTTP,C2,ERROR,participant Participant_Sender references undefined process Process_Sender
+IDOC_TO_HTTP,C2,ERROR,participant Participant_Receiver references undefined process Process_Receiver
+IDOC_TO_HTTP,C3,ERROR,channel MsgFlow_Outbound attaches to EndEvent_Outbound inside non-integration process Sub_Process_Core
+IDOC_TO_HTTP,C4,ERROR,"receiver MsgFlow_Outbound is SFTP, requested HTTP"
+IDOC_TO_HTTP,C5,WARN,parameter SFTP_CREDENTIAL_ALIAS is declared but never used
+IDOC_TO_HTTP,C5,WARN,parameter SFTP_PORT is declared but never used
+IDOC_TO_HTTP,C6,ERROR,shipped artifact ExceptionHandler.groovy is never referenced
+IDOC_TO_HTTP,C6,ERROR,shipped artifact ORDERS05_To_CSV.xsl is never referenced
+IDOC_TO_HTTP,C7,WARN,no BPMN diagram-interchange section
+IDOC_TO_FILE,C2,ERROR,participant Participant_Sender references undefined process Process_Sender
+IDOC_TO_FILE,C2,ERROR,participant Participant_Receiver references undefined process Process_Receiver
+IDOC_TO_FILE,C3,ERROR,channel MsgFlow_Outbound attaches to EndEvent_Outbound inside non-integration process Sub_Process_Core
+IDOC_TO_FILE,C4,ERROR,"receiver MsgFlow_Outbound is SFTP, requested FILE"
+IDOC_TO_FILE,C5,WARN,parameter SFTP_CREDENTIAL_ALIAS is declared but never used
+IDOC_TO_FILE,C5,WARN,parameter SFTP_PORT is declared but never used
+IDOC_TO_FILE,C6,ERROR,shipped artifact ExceptionHandler.groovy is never referenced
+IDOC_TO_FILE,C6,ERROR,shipped artifact ORDERS05_To_CSV.xsl is never referenced
+IDOC_TO_FILE,C7,WARN,no BPMN diagram-interchange section
+IDOC_TO_PROCESSDIRECT,C2,ERROR,participant Participant_Sender references undefined process Process_Sender
+IDOC_TO_PROCESSDIRECT,C2,ERROR,participant Participant_Receiver references undefined process Process_Receiver
+IDOC_TO_PROCESSDIRECT,C3,ERROR,channel MsgFlow_Outbound attaches to EndEvent_Outbound inside non-integration process Sub_Process_Core
+IDOC_TO_PROCESSDIRECT,C4,ERROR,"receiver MsgFlow_Outbound is SFTP, requested PROCESSDIRECT"
+IDOC_TO_PROCESSDIRECT,C5,WARN,parameter SFTP_CREDENTIAL_ALIAS is declared but never used
+IDOC_TO_PROCESSDIRECT,C5,WARN,parameter SFTP_PORT is declared but never used
+IDOC_TO_PROCESSDIRECT,C6,ERROR,shipped artifact ExceptionHandler.groovy is never referenced
+IDOC_TO_PROCESSDIRECT,C6,ERROR,shipped artifact ORDERS05_To_CSV.xsl is never referenced
+IDOC_TO_PROCESSDIRECT,C7,WARN,no BPMN diagram-interchange section
+HTTPS_TO_SFTP,C2,ERROR,participant Participant_Sender references undefined process Process_Sender
+HTTPS_TO_SFTP,C2,ERROR,participant Participant_Receiver references undefined process Process_Receiver
+HTTPS_TO_SFTP,C3,ERROR,channel MsgFlow_Outbound attaches to EndEvent_Outbound inside non-integration process Sub_Process_Core
+HTTPS_TO_SFTP,C4,ERROR,"sender MsgFlow_Inbound is IDOC, requested HTTPS"
+HTTPS_TO_SFTP,C5,WARN,parameter SFTP_CREDENTIAL_ALIAS is declared but never used
+HTTPS_TO_SFTP,C5,WARN,parameter SFTP_PORT is declared but never used
+HTTPS_TO_SFTP,C6,ERROR,shipped artifact ExceptionHandler.groovy is never referenced
+HTTPS_TO_SFTP,C6,ERROR,shipped artifact ORDERS05_To_CSV.xsl is never referenced
+HTTPS_TO_SFTP,C7,WARN,no BPMN diagram-interchange section
+HTTPS_TO_HTTP,C2,ERROR,participant Participant_Sender references undefined process Process_Sender
+HTTPS_TO_HTTP,C2,ERROR,participant Participant_Receiver references undefined process Process_Receiver
+HTTPS_TO_HTTP,C3,ERROR,channel MsgFlow_Outbound attaches to EndEvent_Outbound inside non-integration process Sub_Process_Core
+HTTPS_TO_HTTP,C4,ERROR,"sender MsgFlow_Inbound is IDOC, requested HTTPS"
+HTTPS_TO_HTTP,C4,ERROR,"receiver MsgFlow_Outbound is SFTP, requested HTTP"
+HTTPS_TO_HTTP,C5,WARN,parameter SFTP_CREDENTIAL_ALIAS is declared but never used
+HTTPS_TO_HTTP,C5,WARN,parameter SFTP_PORT is declared but never used
+HTTPS_TO_HTTP,C6,ERROR,shipped artifact ExceptionHandler.groovy is never referenced
+HTTPS_TO_HTTP,C6,ERROR,shipped artifact ORDERS05_To_CSV.xsl is never referenced
+HTTPS_TO_HTTP,C7,WARN,no BPMN diagram-interchange section
+HTTPS_TO_FILE,C2,ERROR,participant Participant_Sender references undefined process Process_Sender
+HTTPS_TO_FILE,C2,ERROR,participant Participant_Receiver references undefined process Process_Receiver
+HTTPS_TO_FILE,C3,ERROR,channel MsgFlow_Outbound attaches to EndEvent_Outbound inside non-integration process Sub_Process_Core
+HTTPS_TO_FILE,C4,ERROR,"sender MsgFlow_Inbound is IDOC, requested HTTPS"
+HTTPS_TO_FILE,C4,ERROR,"receiver MsgFlow_Outbound is SFTP, requested FILE"
+HTTPS_TO_FILE,C5,WARN,parameter SFTP_CREDENTIAL_ALIAS is declared but never used
+HTTPS_TO_FILE,C5,WARN,parameter SFTP_PORT is declared but never used
+HTTPS_TO_FILE,C6,ERROR,shipped artifact ExceptionHandler.groovy is never referenced
+HTTPS_TO_FILE,C6,ERROR,shipped artifact ORDERS05_To_CSV.xsl is never referenced
+HTTPS_TO_FILE,C7,WARN,no BPMN diagram-interchange section
+HTTPS_TO_PROCESSDIRECT,C2,ERROR,participant Participant_Sender references undefined process Process_Sender
+HTTPS_TO_PROCESSDIRECT,C2,ERROR,participant Participant_Receiver references undefined process Process_Receiver
+HTTPS_TO_PROCESSDIRECT,C3,ERROR,channel MsgFlow_Outbound attaches to EndEvent_Outbound inside non-integration process Sub_Process_Core
+HTTPS_TO_PROCESSDIRECT,C4,ERROR,"sender MsgFlow_Inbound is IDOC, requested HTTPS"
+HTTPS_TO_PROCESSDIRECT,C4,ERROR,"receiver MsgFlow_Outbound is SFTP, requested PROCESSDIRECT"
+HTTPS_TO_PROCESSDIRECT,C5,WARN,parameter SFTP_CREDENTIAL_ALIAS is declared but never used
+HTTPS_TO_PROCESSDIRECT,C5,WARN,parameter SFTP_PORT is declared but never used
+HTTPS_TO_PROCESSDIRECT,C6,ERROR,shipped artifact ExceptionHandler.groovy is never referenced
+HTTPS_TO_PROCESSDIRECT,C6,ERROR,shipped artifact ORDERS05_To_CSV.xsl is never referenced
+HTTPS_TO_PROCESSDIRECT,C7,WARN,no BPMN diagram-interchange section
+TIMER_TO_SFTP,C2,ERROR,participant Participant_Sender references undefined process Process_Sender
+TIMER_TO_SFTP,C2,ERROR,participant Participant_Receiver references undefined process Process_Receiver
+TIMER_TO_SFTP,C3,ERROR,channel MsgFlow_Outbound attaches to EndEvent_Outbound inside non-integration process Sub_Process_Core
+TIMER_TO_SFTP,C4,ERROR,unexpected IDOC sender MsgFlow_Inbound for TIMER ingress
+TIMER_TO_SFTP,C4,ERROR,requested timer start event is absent
+TIMER_TO_SFTP,C5,WARN,parameter SFTP_CREDENTIAL_ALIAS is declared but never used
+TIMER_TO_SFTP,C5,WARN,parameter SFTP_PORT is declared but never used
+TIMER_TO_SFTP,C6,ERROR,shipped artifact ExceptionHandler.groovy is never referenced
+TIMER_TO_SFTP,C6,ERROR,shipped artifact ORDERS05_To_CSV.xsl is never referenced
+TIMER_TO_SFTP,C7,WARN,no BPMN diagram-interchange section
+TIMER_TO_HTTP,C2,ERROR,participant Participant_Sender references undefined process Process_Sender
+TIMER_TO_HTTP,C2,ERROR,participant Participant_Receiver references undefined process Process_Receiver
+TIMER_TO_HTTP,C3,ERROR,channel MsgFlow_Outbound attaches to EndEvent_Outbound inside non-integration process Sub_Process_Core
+TIMER_TO_HTTP,C4,ERROR,unexpected IDOC sender MsgFlow_Inbound for TIMER ingress
+TIMER_TO_HTTP,C4,ERROR,requested timer start event is absent
+TIMER_TO_HTTP,C4,ERROR,"receiver MsgFlow_Outbound is SFTP, requested HTTP"
+TIMER_TO_HTTP,C5,WARN,parameter SFTP_CREDENTIAL_ALIAS is declared but never used
+TIMER_TO_HTTP,C5,WARN,parameter SFTP_PORT is declared but never used
+TIMER_TO_HTTP,C6,ERROR,shipped artifact ExceptionHandler.groovy is never referenced
+TIMER_TO_HTTP,C6,ERROR,shipped artifact ORDERS05_To_CSV.xsl is never referenced
+TIMER_TO_HTTP,C7,WARN,no BPMN diagram-interchange section
+TIMER_TO_FILE,C2,ERROR,participant Participant_Sender references undefined process Process_Sender
+TIMER_TO_FILE,C2,ERROR,participant Participant_Receiver references undefined process Process_Receiver
+TIMER_TO_FILE,C3,ERROR,channel MsgFlow_Outbound attaches to EndEvent_Outbound inside non-integration process Sub_Process_Core
+TIMER_TO_FILE,C4,ERROR,unexpected IDOC sender MsgFlow_Inbound for TIMER ingress
+TIMER_TO_FILE,C4,ERROR,requested timer start event is absent
+TIMER_TO_FILE,C4,ERROR,"receiver MsgFlow_Outbound is SFTP, requested FILE"
+TIMER_TO_FILE,C5,WARN,parameter SFTP_CREDENTIAL_ALIAS is declared but never used
+TIMER_TO_FILE,C5,WARN,parameter SFTP_PORT is declared but never used
+TIMER_TO_FILE,C6,ERROR,shipped artifact ExceptionHandler.groovy is never referenced
+TIMER_TO_FILE,C6,ERROR,shipped artifact ORDERS05_To_CSV.xsl is never referenced
+TIMER_TO_FILE,C7,WARN,no BPMN diagram-interchange section
+TIMER_TO_PROCESSDIRECT,C2,ERROR,participant Participant_Sender references undefined process Process_Sender
+TIMER_TO_PROCESSDIRECT,C2,ERROR,participant Participant_Receiver references undefined process Process_Receiver
+TIMER_TO_PROCESSDIRECT,C3,ERROR,channel MsgFlow_Outbound attaches to EndEvent_Outbound inside non-integration process Sub_Process_Core
+TIMER_TO_PROCESSDIRECT,C4,ERROR,unexpected IDOC sender MsgFlow_Inbound for TIMER ingress
+TIMER_TO_PROCESSDIRECT,C4,ERROR,requested timer start event is absent
+TIMER_TO_PROCESSDIRECT,C4,ERROR,"receiver MsgFlow_Outbound is SFTP, requested PROCESSDIRECT"
+TIMER_TO_PROCESSDIRECT,C5,WARN,parameter SFTP_CREDENTIAL_ALIAS is declared but never used
+TIMER_TO_PROCESSDIRECT,C5,WARN,parameter SFTP_PORT is declared but never used
+TIMER_TO_PROCESSDIRECT,C6,ERROR,shipped artifact ExceptionHandler.groovy is never referenced
+TIMER_TO_PROCESSDIRECT,C6,ERROR,shipped artifact ORDERS05_To_CSV.xsl is never referenced
+TIMER_TO_PROCESSDIRECT,C7,WARN,no BPMN diagram-interchange section
+DUAL_TO_SFTP,C2,ERROR,participant Participant_Sender references undefined process Process_Sender
+DUAL_TO_SFTP,C2,ERROR,participant Participant_Receiver references undefined process Process_Receiver
+DUAL_TO_SFTP,C3,ERROR,channel MsgFlow_Outbound attaches to EndEvent_Outbound inside non-integration process Sub_Process_Core
+DUAL_TO_SFTP,C4,ERROR,requested timer start event is absent
+DUAL_TO_SFTP,C5,WARN,parameter SFTP_CREDENTIAL_ALIAS is declared but never used
+DUAL_TO_SFTP,C5,WARN,parameter SFTP_PORT is declared but never used
+DUAL_TO_SFTP,C6,ERROR,shipped artifact ExceptionHandler.groovy is never referenced
+DUAL_TO_SFTP,C6,ERROR,shipped artifact ORDERS05_To_CSV.xsl is never referenced
+DUAL_TO_SFTP,C7,WARN,no BPMN diagram-interchange section
+DUAL_TO_HTTP,C2,ERROR,participant Participant_Sender references undefined process Process_Sender
+DUAL_TO_HTTP,C2,ERROR,participant Participant_Receiver references undefined process Process_Receiver
+DUAL_TO_HTTP,C3,ERROR,channel MsgFlow_Outbound attaches to EndEvent_Outbound inside non-integration process Sub_Process_Core
+DUAL_TO_HTTP,C4,ERROR,requested timer start event is absent
+DUAL_TO_HTTP,C4,ERROR,"receiver MsgFlow_Outbound is SFTP, requested HTTP"
+DUAL_TO_HTTP,C5,WARN,parameter SFTP_CREDENTIAL_ALIAS is declared but never used
+DUAL_TO_HTTP,C5,WARN,parameter SFTP_PORT is declared but never used
+DUAL_TO_HTTP,C6,ERROR,shipped artifact ExceptionHandler.groovy is never referenced
+DUAL_TO_HTTP,C6,ERROR,shipped artifact ORDERS05_To_CSV.xsl is never referenced
+DUAL_TO_HTTP,C7,WARN,no BPMN diagram-interchange section
+DUAL_TO_FILE,C2,ERROR,participant Participant_Sender references undefined process Process_Sender
+DUAL_TO_FILE,C2,ERROR,participant Participant_Receiver references undefined process Process_Receiver
+DUAL_TO_FILE,C3,ERROR,channel MsgFlow_Outbound attaches to EndEvent_Outbound inside non-integration process Sub_Process_Core
+DUAL_TO_FILE,C4,ERROR,requested timer start event is absent
+DUAL_TO_FILE,C4,ERROR,"receiver MsgFlow_Outbound is SFTP, requested FILE"
+DUAL_TO_FILE,C5,WARN,parameter SFTP_CREDENTIAL_ALIAS is declared but never used
+DUAL_TO_FILE,C5,WARN,parameter SFTP_PORT is declared but never used
+DUAL_TO_FILE,C6,ERROR,shipped artifact ExceptionHandler.groovy is never referenced
+DUAL_TO_FILE,C6,ERROR,shipped artifact ORDERS05_To_CSV.xsl is never referenced
+DUAL_TO_FILE,C7,WARN,no BPMN diagram-interchange section
+DUAL_TO_PROCESSDIRECT,C2,ERROR,participant Participant_Sender references undefined process Process_Sender
+DUAL_TO_PROCESSDIRECT,C2,ERROR,participant Participant_Receiver references undefined process Process_Receiver
+DUAL_TO_PROCESSDIRECT,C3,ERROR,channel MsgFlow_Outbound attaches to EndEvent_Outbound inside non-integration process Sub_Process_Core
+DUAL_TO_PROCESSDIRECT,C4,ERROR,requested timer start event is absent
+DUAL_TO_PROCESSDIRECT,C4,ERROR,"receiver MsgFlow_Outbound is SFTP, requested PROCESSDIRECT"
+DUAL_TO_PROCESSDIRECT,C5,WARN,parameter SFTP_CREDENTIAL_ALIAS is declared but never used
+DUAL_TO_PROCESSDIRECT,C5,WARN,parameter SFTP_PORT is declared but never used
+DUAL_TO_PROCESSDIRECT,C6,ERROR,shipped artifact ExceptionHandler.groovy is never referenced
+DUAL_TO_PROCESSDIRECT,C6,ERROR,shipped artifact ORDERS05_To_CSV.xsl is never referenced
+DUAL_TO_PROCESSDIRECT,C7,WARN,no BPMN diagram-interchange section

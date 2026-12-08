@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<parameters>
+  <param><name>RECEIVER_ADDRESS</name><type>xsd:string</type><value>/target/orders</value></param>
+  <param><name>RECEIVER_CREDENTIAL</name><type>xsd:string</type><value>RECEIVER_CRED</value></param>
+  <param><name>SENDER_ADDRESS</name><type>xsd:string</type><value>/orders/inbound</value></param>
+</parameters>
